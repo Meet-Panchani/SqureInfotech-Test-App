@@ -1,9 +1,8 @@
 class AppStrings {
-  AppStrings._();
 
   static const String appTitle = 'Star Wars Characters';
   static const String appBarHome  = 'Home';
-  static const String loadingCharacters = 'Loading characters...';
+  static const String loadingCharacters = 'Loading...';
   static const String loadingMore = 'Loading more...';
   static const String connectionFailed= 'Connection Failed';
   static const String tryAgain= 'Try Again';
